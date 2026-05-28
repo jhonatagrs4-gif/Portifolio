@@ -1,0 +1,171 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+
+  background-image: url( "amanhecer.png");
+  background-attachment: fixed;
+      background-position: center;
+      background-size: cover;
+      height: auto;
+      margin: 0 auto;
+color:black;
+font-size: large;
+font-family: sans-serif;
+
+}
+
+body.modo-alternativo{
+background-image: url("antartida.png");
+font-family: sans-serif;
+color: silver;
+
+}
+
+.minha-imagem {
+
+border-radius: 15px;     /* deixa as bordas da imagem arredondadas */
+object-fit: cover;
+width: 200px;
+height: auto;
+margin-left: auto;
+max-width: 600px;
+float: right;
+
+}
+
+.menu-links{
+display: flex;
+list-style: none;
+padding: 90px;
+margin: 80px;
+gap: 150px;
+color: silver;
+margin: 0 auto;
+
+}
+
+.segunda-linha{
+display: flex;
+align-items: center;
+gap: 10px;
+justify-content: space-between;
+width: 100%;
+margin:-10px auto;
+
+}
+
+nav{
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 30px;
+justify-content: space-around;
+
+}
+
+nav h1{
+    flex: 0 0 100%;
+    margin-bottom: 10px;
+    text-align: center;
+    color: black;
+    
+
+}
+
+
+h2{
+  color: silver;
+  font-family: sans-serif;
+
+}
+
+h3{
+color: blue;
+font-family: sans-serif;
+
+
+}
+
+.contato{
+color: blue;
+
+}
+
+.meu-botao{
+    /* Aparência do botão */
+  background-color: #007bff;
+  color: silver;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none; /* Remove o sublinhado do link */
+  
+  /* Transição suave ao passar o mouse */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  
+  /* Centralização */
+  display: flex;
+justify-content:space-evenly ;
+
+}
+
+/* Efeito ao passar o mouse */
+.meu-botao:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px); /* Cria um leve efeito de pulo */
+}
+
+/* Efeito ao clicar */
+.meu-botao:active {
+  transform: translateY(0);
+
+}
+
+.caixa-texto{
+    padding: 200px;
+    border: none;
+    padding: 10px;
+    color:black;
+    font-family:'Times New Roman', Times, serif;
+  
+
+    /*aplicando a quebra de linha automatica*/
+    overflow-wrap: break-word;
+    word-break: break-word;
+
+}
+
+.meu-botao1{
+  display:flex;
+  justify-content: auto;
+
+    /* Aparência do botão */
+  background-color: white;
+  color:black ;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none; /* Remove o sublinhado do link */
+  
+  /* Transição suave ao passar o mouse */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  
+  /* Centralização */
+  display: inline-block;
+}
+
+/* Efeito ao passar o mouse */
+.meu-botao1:hover {
+  background-color: silver;
+  transform: translateY(-2px); /* Cria um leve efeito de pulo */
+}
+
+/* Efeito ao clicar */
+.meu-botao1:active {
+  transform: translateY(0);
+
+}
